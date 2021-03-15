@@ -1,5 +1,5 @@
 <ul>
-  <li><a href="{{ site.baseurl }}/wiki/Configuring-the-zombies/">Configuring the zombies</a></li>
+  <li><a href="Configuring-the-zombies/">Configuring the zombies</a></li>
   <li>Using the API
    <ul>
       <li></li>
