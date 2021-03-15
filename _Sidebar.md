@@ -1,5 +1,5 @@
 <ul>
-  <li>[Configuring the zombies](https://github.com/EricLangezaal/ZombieApocalypse/wiki/Configuring-the-zombies)</li>
+  <li><a href="{{ site.baseurl }}/wiki/Configuring-the-zombies/">Configuring the zombies</a></li>
   <li>Using the API
    <ul>
       <li></li>
