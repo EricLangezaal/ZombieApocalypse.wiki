@@ -3,7 +3,6 @@
   <li>Using the API
    <ul>
       <li></li>
-      <li>Sub-page two</li>
    </ul>
   </li>
 </ul>
