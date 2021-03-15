@@ -1,6 +1,8 @@
 ## Overview
 Unlike other settings, explaining everything about the zombies settings would become hard to manage in a comment.
-Here I will explain how you can customize the zombies. Keep in mind that ***most of this functionality was added in version 1.3+***.<br>
+Here I will explain how you can customize the zombies. Keep in mind that **most of this functionality was added in version 1.3+**.
+
+
 All zombie settings can be found under the `zombies` key. Do not change the uppercase name of the zombies, these are required internally to link them. For the example/default configuration, see the configuration hosted [here](https://github.com/EricLangezaal/ZombieApocalypse/blob/master/src/main/resources/config.yml).
 
 ## Stopping a zombie from spawning
