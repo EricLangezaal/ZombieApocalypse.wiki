@@ -21,7 +21,7 @@ In order to build against ZombieApocalypse, you have to add it as a dependency. 
 
 It could be that your IDE complains about not being able to find that version. When you try and build it however, it will be able to load it correctly, so you can safely ignore that. If you want you can also use `master-1dba74601e-1` as a version.
 
-## **Set ZombieApocalypse as (soft)depend**
+## **Set ZombieApocalypse as a (soft)depend**
 Add `ZombieApocalypse` as a (soft)depend in your `plugin.yml`. See the snippet below for an example. If you set it as a softdepend, don't forget to actually check if the plugin is present before accessing the API.
 
 ```YAML
