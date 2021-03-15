@@ -1,7 +1,7 @@
 This step-by-step tutorial explains how you can make your plugin hook into ZombieApocalypse, allowing you to make add-ons of your own!
 
 ## **Import with Maven**
-In order to build against ZombieApocalypse, you have to add it as a dependency. You can use the following dependency, which will automatically link to the latest version!
+In order to build against ZombieApocalypse, you have to add it as a dependency. You can use the following, which will automatically link to the latest version!
 ```XML
 <repositories>
   <repository>
