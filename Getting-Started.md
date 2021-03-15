@@ -1,0 +1,35 @@
+This step-by-step tutorial explains how you can make your plugin hook into ZombieApocalypse, allowing you to make add-ons of your own!
+
+## **Import with Maven**
+In order to build against ZombieApocalypse, you have to add it as a dependency. You can use the following dependency, which will automatically link to the latest version!
+```XML
+<repositories>
+  <repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+  </repository>
+</repositories>
+
+<dependencies>
+    <dependency>
+      <groupId>com.github.EricLangezaal</groupId>
+      <artifactId>ZombieApocalypse</artifactId>
+      <version>master-SNAPSHOT</version>
+    </dependency>
+</dependencies>
+```
+
+It could be that your IDE complains about not being able to find that version. When you try and build it however, it will be able to load it correctly, so you can safely ignore that. If you want you can also use `master-1dba74601e-1` as a version.
+
+## **Set ZombieApocalypse as (soft)depend**
+Add `ZombieApocalypse` as a (soft)depend in your `plugin.yml`. See the snippet below for an example. If you set it as a softdepend, don't forget to actually check if the plugin is present before accessing the API.
+
+```YAML
+name: ExamplePlugin
+version: 1.0
+main: your.main.path.here
+depend: [ZombieApocalypse]
+```
+
+## **Loading the JavaDoc**
+The JitPack dependency actually has Javadocs integrated! To load them in Intellij IDEA, right-click on your `pom.xml` -> Maven -> Download Sources and Documentation. In Eclipse you have to click on your project folder -> Maven -> Download JavaDoc.
