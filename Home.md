@@ -2,4 +2,4 @@
 
 # Developer API
   * ### [Getting started](https://github.com/EricLangezaal/ZombieApocalypse/wiki/Getting-started)
-  * ### Coming soon... 
+  * ### [Getting started](https://github.com/EricLangezaal/ZombieApocalypse/wiki/Using-the-Apocalypse-API)
