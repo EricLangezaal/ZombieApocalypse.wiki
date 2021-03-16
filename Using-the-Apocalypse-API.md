@@ -1,4 +1,4 @@
-**Before you start, make sure you have setup the [JavaDocs correctly](https://github.com/EricLangezaal/ZombieApocalypse/wiki/Getting-started#loading-the-javadoc).** This page covers every aspect of how use the API to manage apocalypses.
+**Before you start, make sure you have setup the dependency and the [JavaDocs correctly](https://github.com/EricLangezaal/ZombieApocalypse/wiki/Getting-started#loading-the-javadoc).** This page covers every aspect of how use the API to manage apocalypses.
 
 ## Interacting with the API
 All of this functionality is under the `ApocalypseAPI` class, use it to get an instance of this API.
