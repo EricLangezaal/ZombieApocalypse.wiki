@@ -47,7 +47,7 @@ long endEpochSecond = apocalypse.getEndEpochSecond();
 Bukkit.getLogger().info("Apocalypse will go on for " + endEpochSecond - java.time.Instant.now().getEpochSecond() + " seconds");
 ```
 
-Or to change the title of the BossBar
+Or change the title of the BossBar
 ```Java
 Apocalypse apocalypse = ApocalypseAPI.getApocalypse("myWorld");
 if (apocalypse == null) return; // if there is no apocalypse in that world
