@@ -19,8 +19,8 @@ ZombieType type = ZombieType.getType(boomer); // where boomer is the zombie we s
 
 # Custom Events
 Currently this plugin has two events. 
-* ZombiePreSpawnEvent - called just before a zombie would be spawned through **the apocalypse**, allowing you to cancel it.
-* ZombieSpawnedEvent - called after a zombie has spawned, allowing you to modify this zombie. Also includes the reason for spawning.
+* ZombiePreSpawnEvent - called before a zombie is spawned through **the apocalypse**, allowing you to cancel it.
+* ZombieSpawnedEvent - called after a zombie has spawned, allowing you to modify this zombie.
 
 ### ZombiePreSpawnEvent
 This event only contains information about the type of zombie and the location, as the zombie itself hasn't yet been created nor loaded. This event is only called for zombies spawned through the ongoing apocalypse replacing a monster with a custom zombie.
