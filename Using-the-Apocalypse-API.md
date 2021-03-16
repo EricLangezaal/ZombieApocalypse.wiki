@@ -56,9 +56,8 @@ apocalypse.getBossBar().setTitle("Hello World");
 ```
 
 ### Changing the mob cap
-This too can be done for world which are not loaded, in which case my plugin will modify the mob cap as soon as the world loads. 
-
-Set the mob cap (maximum amount of zombie spawns per chunk) to 100 for world `myWorld`
+This too can be done for a world which is not loaded, in which case my plugin will modify the mob cap as soon as the world loads. 
+Set the mob cap (maximum amount of zombie spawns per chunk) to 100 for world `myWorld`.
 ```Java
 ApocalypseAPI.setMobCap("myWorld", 100);
 ```
