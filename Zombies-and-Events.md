@@ -23,7 +23,7 @@ Currently this plugin has two events.
 * ZombieSpawnedEvent - called after a zombie has spawned, allowing you to modify this zombie.
 
 ### ZombiePreSpawnEvent
-This event only contains information about the type of zombie and the location, as the zombie itself hasn't yet been created nor loaded. This event is only called for zombies spawned through the ongoing apocalypse replacing a monster with a custom zombie.
+This event only contains information about the type of zombie and the location, as the zombie itself hasn't yet been created nor loaded. This event is only called for zombies spawned through the ongoing apocalypse replacing a monster with a custom zombie, not for spawn eggs or for those spawned through other means.
 
 Replacing half of the boomers with jumpers and cancelling the other half of them.
 ```Java
