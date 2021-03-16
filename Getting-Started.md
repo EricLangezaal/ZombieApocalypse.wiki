@@ -1,7 +1,9 @@
 This step-by-step tutorial explains how you can make your plugin hook into ZombieApocalypse, allowing you to make add-ons of your own!
 
-## **Import with Maven**
-In order to build against ZombieApocalypse, you have to add it as a dependency. You can use the following, which will automatically link to the latest version!
+## Adding ZombieApocalypse to your project 
+It could be that your IDE complains about not being able to find that version. When you try and build it however, it will be able to load it correctly, so you can safely ignore that. If you want you can also use `master-1dba74601e-1` as a version.
+
+### **Maven**
 ```XML
 <repositories>
   <repository>
@@ -19,7 +21,18 @@ In order to build against ZombieApocalypse, you have to add it as a dependency. 
 </dependencies>
 ```
 
-It could be that your IDE complains about not being able to find that version. When you try and build it however, it will be able to load it correctly, so you can safely ignore that. If you want you can also use `master-1dba74601e-1` as a version.
+### **Gradle**
+```Gradle
+allprojects {
+   repositories {
+      maven { url 'https://jitpack.io' }
+   }
+}
+
+dependencies {
+   implementation 'com.github.EricLangezaal:ZombieApocalypse:master-SNAPSHOT'
+}
+```
 
 ## **Set ZombieApocalypse as a (soft)depend**
 Add `ZombieApocalypse` as a (soft)depend in your `plugin.yml`. See the snippet below for an example. If you set it as a softdepend, don't forget to actually check if the plugin is present before accessing the API.
