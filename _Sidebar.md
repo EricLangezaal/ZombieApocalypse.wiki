@@ -3,6 +3,7 @@
   <li>Developer API
    <ul>
       <li><a href="Getting-started/">Getting started</a></li>
+      <li><a href="Using-the-Apocalypse-API/">Using the Apocalypse API</a></li>
    </ul>
   </li>
 </ul>
