@@ -46,3 +46,5 @@ depend: [ZombieApocalypse]
 
 ## **Loading the JavaDoc**
 The JitPack dependency actually has Javadocs integrated! To load them in Intellij IDEA, right-click on your `pom.xml` -> Maven -> Download Sources and Documentation. In Eclipse you have to click on your project folder -> Maven -> Download JavaDoc.
+
+## Next -> [Using the Apocalypse API](https://github.com/EricLangezaal/ZombieApocalypse/wiki/Using-the-Apocalypse-API)
