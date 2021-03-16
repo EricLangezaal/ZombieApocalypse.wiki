@@ -1,7 +1,7 @@
 This step-by-step tutorial explains how you can make your plugin hook into ZombieApocalypse, allowing you to make add-ons of your own!
 
 ## Adding ZombieApocalypse to your project 
-It could be that your IDE complains about not being able to find that version. When you try and build it however, it will be able to load it correctly, so you can safely ignore that. If you want you can also use `master-1dba74601e-1` as a version.
+It could be that your IDE complains about not being able to find the version. When you try and build it however, it should be able to load it correctly, so you can safely ignore that. If you want you can also use `master-1dba74601e-1` as a version.
 
 ### **Maven**
 ```XML
