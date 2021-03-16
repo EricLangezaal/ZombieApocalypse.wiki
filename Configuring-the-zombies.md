@@ -1,5 +1,5 @@
 ## Overview
-Unlike other settings, explaining everything about the zombies settings would become hard to manage in a comment.
+Unlike other settings, explaining everything about the zombie settings would become hard to manage in a comment.
 Here I will explain how you can customize the zombies. Keep in mind that **most of this functionality was added in version 1.3+**.
 
 
