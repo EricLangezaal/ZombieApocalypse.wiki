@@ -11,6 +11,12 @@ boomer.setCustomName("creeper");
 boomer.setCustomNameVisible(true);
 ```
 
+It is also possible to spawn a zombie with its type chosen randomly from those enabled in the configuration:
+```Java
+Location loc = ...
+Zombie random = ApocalypseAPI.spawnZombie(loc);
+```
+
 ## Finding out the type of a zombie
 Using the `ZombieType` class, you can fetch the type of a potentially custom zombie. This will return null if it is not custom.
 ```Java
