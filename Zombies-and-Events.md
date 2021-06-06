@@ -28,8 +28,8 @@ By default this plugin will replace all Minecraft monster spawns during an apoca
 ```Java
 Location loc = ...
 loc.getWorld().spawn(loc, Skeleton.class, CreatureSpawnEvent.SpawnReason.DEFAULT, (zombie) -> {
-                    zombie.setMetadata("ignoreZombie", new FixedMetadataValue(yourPluginInstance, null));
-                });
+        zombie.setMetadata("ignoreZombie", new FixedMetadataValue(yourPluginInstance, null));
+});
 ```
 
 
