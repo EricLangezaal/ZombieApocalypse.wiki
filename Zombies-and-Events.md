@@ -57,7 +57,7 @@ public void beforeZombieSpawn(ZombiePreSpawnEvent event){
 ```
 
 ### ZombieSpawnedEvent
-This event is called after the server has already spawned the zombie. It is therefore possible to get this zombie and change its attributes, just like you would normally. As zombies can be spawned in multiple ways, it is possible to also get [the spawn reason](https://github.com/EricLangezaal/ZombieApocalypse/blob/394c31477f1ae93c9ad135eb41399b50e9e9a8e0/src/main/java/com/ericdebouwer/zombieapocalypse/api/ZombieSpawnedEvent.java#L74-L97). 
+This event is called after the server has already spawned the zombie. It is therefore possible to get this zombie and change its attributes, just like you would normally. As zombies can be spawned in multiple ways, it is possible to also get [the spawn reason](https://github.com/EricLangezaal/ZombieApocalypse/blob/master/src/main/java/com/ericdebouwer/zombieapocalypse/api/ZombieSpawnedEvent.java#L77-L100). 
 
 Make all tank zombies spawned by my plugin have the glowing potion effect.
 ```Java
