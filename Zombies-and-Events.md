@@ -23,6 +23,17 @@ Using the `ZombieType` class, you can fetch the type of a potentially custom zom
 ZombieType type = ZombieType.getType(boomer); // where boomer is the zombie we spawned above
 ```
 
+## Making ZombieApocalypse ignore your entities
+By default this plugin will replace all Minecraft monster spawns during an apocalypse. It will ignore all entities spawned with the spawn reason `CUSTOM` (default reason if spawned through a plugin), so in most cases entities you spawn will already be ignored by this plugin. If you want to spawn your monster under another spawn reason however, you can explicitly make ZombieApocalypse ignore it.
+```Java
+Location loc = ...
+loc.getWorld().spawn(loc, Skeleton.class, CreatureSpawnEvent.SpawnReason.DEFAULT, (zombie) -> {
+                    zombie.setMetadata("ignoreZombie", new FixedMetadataValue(yourPluginInstance, null));
+                });
+```
+
+
+
 # Custom Events
 Currently this plugin has two events. 
 * ZombiePreSpawnEvent - called before a zombie is spawned through **the apocalypse**, allowing you to cancel it.
