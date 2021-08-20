@@ -40,7 +40,7 @@ It is possible to obtain information from an ongoing apocalypse. This can be use
 
 Getting the duration of the apocalypse in a certain world.
 ```Java
-Apocalypse apocalypse = ApocalypseAPI.getApocalypse("myWorld");
+Apocalypse apocalypse = apocalypseAPI.getApocalypse("myWorld");
 if (apocalypse == null) return; // if there is no apocalypse in that world
 
 long endEpochSecond = apocalypse.getEndEpochSecond();
