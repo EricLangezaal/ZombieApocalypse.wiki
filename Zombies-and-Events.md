@@ -6,7 +6,7 @@ Make sure you have read [Interacting with the API](https://github.com/EricLangez
 Spawn a boomer zombie and call it `creeper`.
 ```Java
 Location loc = ...
-Zombie boomer = ApocalypseAPI.spawnZombie(loc, ZombieType.BOOMER);
+Zombie boomer = apocalypseAPI.spawnZombie(loc, ZombieType.BOOMER);
 boomer.setCustomName("creeper");
 boomer.setCustomNameVisible(true);
 ```
@@ -14,7 +14,7 @@ boomer.setCustomNameVisible(true);
 It is also possible to spawn a zombie with its type chosen randomly from those enabled in the configuration:
 ```Java
 Location loc = ...
-Zombie random = ApocalypseAPI.spawnZombie(loc);
+Zombie random = apocalypseAPI.spawnZombie(loc);
 ```
 
 ## Finding out the type of a zombie
