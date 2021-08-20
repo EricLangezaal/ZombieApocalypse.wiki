@@ -49,7 +49,7 @@ Bukkit.getLogger().info("Apocalypse will go on for " + endEpochSecond - java.tim
 
 Or change the title of the BossBar.
 ```Java
-Apocalypse apocalypse = ApocalypseAPI.getApocalypse("myWorld");
+Apocalypse apocalypse = apocalypseAPI.getApocalypse("myWorld");
 if (apocalypse == null) return; // if there is no apocalypse in that world
 
 apocalypse.getBossBar().setTitle("Hello World");
@@ -59,7 +59,7 @@ apocalypse.getBossBar().setTitle("Hello World");
 This too can be done for a world which is not loaded, in which case my plugin will modify the mob cap as soon as the world loads. 
 Set the mob cap (maximum amount of zombie spawns per chunk) to 100 for world `myWorld`.
 ```Java
-ApocalypseAPI.setMobCap("myWorld", 100);
+apocalypseAPI.setMobCap("myWorld", 100);
 ```
 
 ## Next -> [Spawning zombies and Custom Events](https://github.com/EricLangezaal/ZombieApocalypse/wiki/Zombies-and-Events)
