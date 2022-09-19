@@ -1,5 +1,5 @@
 <ul>
-  <li><a href="Configuring-the-zombies/">Configuring the zombies</a></li>
+  <li><a href="https://github.com/EricLangezaal/ZombieApocalypse/wiki/Configuring-the-zombies/">Configuring the zombies</a></li>
   <li>Developer API
    <ul>
       <li><a href="Getting-started/">Getting started</a></li>
