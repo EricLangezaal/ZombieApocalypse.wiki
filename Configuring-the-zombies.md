@@ -8,6 +8,9 @@ All zombie settings can be found under the `zombies` key. Do not change the uppe
 ## Stopping a zombie from spawning
 Each zombie type has an `enabled` key, which is set to `true` by default. Simply set this to `false` to stop it from spawning. Keep in mind that you can still get a spawn egg from it, but it won't load any of the settings if it is disabled.
 
+## Changing their name
+Each zombie type has a `name` key, which is the empty string by default. By setting this to anything else, you can make the zombies of that type have a visible custom name above their head, which could be useful for texture packs. You can also use color codes by utilizing the [`§`-symbol](https://www.digminecraft.com/lists/color_list_pc.php). 
+
 ## Changing their custom head
 Each zombie can be fit with a custom head, which is managed through the `head` key under the name of the zombie. If you don't want them to have a custom head, just use the empty string `""` as value. The head key has to be a minecraft texture URL, denoting the skin whose head will be used. To find these URls, take a look at [Minecraft-Heads](https://minecraft-heads.com/custom-heads). Once you find a head you like, scroll all the way down to `Other`. Grab the blue link that starts with "http://textures.minecraft.net/..." and use this. Example giving the `JUMPER` zombie a slime head:
 ```YAML
