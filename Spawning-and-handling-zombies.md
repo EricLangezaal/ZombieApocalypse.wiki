@@ -31,3 +31,5 @@ loc.getWorld().spawn(loc, Skeleton.class, CreatureSpawnEvent.SpawnReason.DEFAULT
         zombie.setMetadata("ignoreZombie", new FixedMetadataValue(yourPluginInstance, null));
 });
 ```
+
+## Next -> [Custom events](https://github.com/EricLangezaal/ZombieApocalypse/wiki/Custom-events/)
