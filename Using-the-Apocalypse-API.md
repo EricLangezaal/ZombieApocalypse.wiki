@@ -62,4 +62,4 @@ Set the mob cap (maximum amount of zombie spawns per chunk) to 100 for world `my
 apocalypseAPI.setMobCap("myWorld", 100);
 ```
 
-## Next -> [Spawning zombies and Custom Events](https://github.com/EricLangezaal/ZombieApocalypse/wiki/Zombies-and-Events)
+## Next -> [Spawning zombies](https://github.com/EricLangezaal/ZombieApocalypse/wiki/Spawning-and-handling-zombies)
