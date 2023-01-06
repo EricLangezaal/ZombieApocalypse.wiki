@@ -17,6 +17,7 @@ It could be that your IDE complains about not being able to find the version. Wh
       <groupId>com.github.EricLangezaal</groupId>
       <artifactId>ZombieApocalypse</artifactId>
       <version>master-SNAPSHOT</version>
+      <scope>provided</scope>
     </dependency>
 </dependencies>
 ```
